@@ -1,0 +1,21 @@
+button{
+    background-color: deeppink;
+    border-radius: 10px;
+}
+nav{
+    justify-content: space-between;
+    display: flex;
+}
+ul{
+    list-style-type: none; display: flex;
+    text-decoration: none;
+    flex: 1;
+    text-align: center;
+    gap: 5rem;
+}
+.a{
+    color: black;
+    font-family: fantasy;
+    font-weight: 400;
+    text-decoration: none;
+}
